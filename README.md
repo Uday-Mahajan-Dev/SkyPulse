@@ -89,3 +89,7 @@ backend/     FastAPI service, warehouse CSVs and the trained pipeline
 frontend/    React dashboard
 vercel.json  Deployment configuration
 ```
+
+## Team
+
+Built by a team of three. Uday Mahajan built the backend, the data warehouse layer and the machine learning pipeline; the frontend dashboard was built by the other team members.
